@@ -53,7 +53,7 @@ Your support keeps this project alive.
 - **"You" Marker** — a slanted YOU tag on your own nickname capsule, so you spot yourself at a glance (v9.1)
 - **BOSS Summary Row** — in boss fights the top ranking row shows boss name + team total damage + team DPS with a full red bar; the title bar slims to timer + kill mark (v9.3)
 - Semi-transparent overlay, background opacity affects only the backdrop (text stays fully opaque)
-- Normal / Mini size toggle (right-click menu)
+- Normal / Mini / Large size toggle (right-click menu; Large added in v9.4.2)
 - Right-click menu integrates all customization (size/damage format/DPS format/opacity/background/theme)
 - **Show Overlay Toggle** — a checkable "Show Overlay" entry in the right-click menu; after hiding the overlay you can bring it back from the main window's right-click menu or the system tray (v9.4.1)
 - **Hover Skill Panel** — hover over a player's rank row to see full skill breakdown
