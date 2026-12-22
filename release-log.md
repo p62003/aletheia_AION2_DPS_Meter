@@ -4,18 +4,23 @@
 
 <summary>English</summary>
 
-## v9.4.4 (2026-09-10)
+## v9.4.4 (2026-12-23)
 
 > This version does **not** require re-consenting to the upload terms (they remain at v2.3, unchanged from v9.4).
 > This version **contains code changes** — please complete the update; swapping data files alone will not work.
 
 ### New Features
 - **New Sanctuary: Snowfield of Lament** — The sanctuary dungeon added in the 2026-09-09 game update. This version registers 9 boss entities across its three difficulties — Triton the Returned and Deltras — with full boss detection and report grouping.
+- **New dungeon: Fanatical Urugugu Canyon** — all three bosses supported on Normal and Hard
+- **New dungeon: Eracus Ruins** — a transcendence dungeon with all three bosses supported across three stages
+- **More difficulties of Reforged Abyss: Ludra, plus additional boss sets in Chalice of Musphe and Fire Temple**
+- **Nightmare: added Chaser Stof, Frozen Executor Erne and Scribe Vellum, plus High Priestess's Illusion, Aulamus, Heladrir and Executioner Nua, 10 stages each**
+- **11 field bosses added for the second Elysea and Asmodae maps**
 
 ### Fixes
 - **Fixed boss mode failing to activate in every dungeon after the 9/9 game update** — The 2026-09-09 update rearranged how NPC information is laid out inside game packets. The app kept reading from the old position, so **no NPC's identifier could be read at all**. Boss detection was left with no input, and the overlay never switched to the boss display in any dungeon. This version realigns to the new layout and tightens the detection conditions to reduce misreads.
-- **Added 4 missing bosses in Chalice of Musphe** — The Guardian Swords (Left / Right) on Normal difficulty, plus Kaldrix's second entity on both Hard and Normal. Fighting these on Normal previously did not trigger boss mode.
-- The boss database grew from 950 to **963**, and the NPC database from 6,626 to **6,639**.
+- **Added 4 missing bosses in Chalice of Musphe** — The Blazing Guardian Swords (Left / Right) on Normal difficulty, plus Kaldrix's second entity on both Hard and Normal. Fighting these on Normal previously did not trigger boss mode.
+- The boss database grew from 950 to **1,079**, and the NPC database from 6,626 to **6,714**.
 
 ### Included from v9.4.2 – v9.4.3 (neither was published here)
 - **New dungeon: Consumed Deus Research Base** — An expedition dungeon with full boss detection and report grouping for its three bosses across Exploration, Conquest [Normal] and Conquest [Hard].
@@ -25,8 +30,7 @@
 - **Two previously unrecognised bosses added** — Krao Seal Guardian in Krao Cave and Urugugu Wind Mage in Urugugu Canyon.
 
 ### Known Limitations
-- **This fix has not been verified in-game** — It was regression-tested offline against real packet data from after the 9/9 update (before the fix no NPC identifier could be read at all; after it, identifiers read correctly and dungeon bosses were detected), and the packaged build was confirmed to launch. But no actual in-game combat test was performed on our side. **If boss mode still fails to activate after updating, please report the dungeon, difficulty and boss name.**
-- **Names for Snowfield of Lament and its bosses are provisional** — They follow this app's existing naming conventions and have not been checked against the game's own localised names, so they may differ from what you see in game. **Boss detection, DPS calculation and report uploads are unaffected.** Please report any mismatch and it will be corrected in the next version.
+- The fix was validated against real combat data captured after the game update. If boss mode does not activate somewhere, please report the dungeon, difficulty and boss name
 - **The three difficulties of Snowfield of Lament are not labelled separately** — Bosses on all three difficulties are detected correctly, but report categories will not show a difficulty tag (which ID block maps to which difficulty is not yet confirmed).
 - **Close the app manually after an update (not fixed in this version)** — Once the updater finishes downloading and closes, the DPS main program does not exit on its own. Close it manually and the new version launches automatically, **completing the update correctly**. This limitation has existed since v9.3.
 - **Changing Windows display scaling may freeze or corrupt the app — please restart it** — Change detection and a restart prompt are in place, but Windows event-dispatch timing does not guarantee the prompt appears before the freeze. Close the app before changing display scaling.
@@ -41,18 +45,23 @@
 
 <summary>繁體中文</summary>
 
-## v9.4.4 (2026-09-10)
+## v9.4.4 (2026-12-23)
 
 > 本版**不需重新同意**上傳條款（條款維持 v9.4 的 2.3，無變更）。
 > 本版**含程式碼變更**，請務必完成更新，僅替換資料檔無效。
 
 ### 新功能
-- **新增聖域「悲嘆的雪原」** — 2026-09-09 遊戲更新新增的聖域副本。本版收錄「歸還者特里頓」與「德爾特拉斯」共 9 筆 BOSS 實體，涵蓋三個難度，BOSS 識別與戰報分組皆已支援。
+- **新增聖域「悲嘆的雪原」** — 2026-09-09 遊戲更新新增的聖域副本。本版收錄「回歸者特里頓」與「泰爾拉斯」共 9 筆 BOSS 實體，涵蓋三個難度，BOSS 識別與戰報分組皆已支援。
+- **新增副本「狂信烏努庫庫峽谷」** — 普通、困難兩個難度，三隻 BOSS 全部支援
+- **新增副本「耶拉庫斯遺跡」** — 超越副本，三隻 BOSS 三個階段全部支援
+- **「深淵重鑄:盧德萊」補上其他難度，「穆斯菲爾的聖杯」「火之神殿」補上新一組 BOSS**
+- **惡夢新增追擊者史托夫、冰凍的執行者艾倫、代筆人貝盧姆，並補上大神官幻影、奧拉姆斯、希爾拉德、處刑者努亞，各 10 個階段**
+- **天界、魔界第二張地圖補上 11 隻野外王**
 
 ### 修正
 - **修正 9/9 遊戲更新後所有副本都無法進入 BOSS 模式** — 遊戲在 2026-09-09 的更新中調整了 NPC 資訊在封包中的排列方式，本程式沿用舊有的讀取位置，導致**場上任何 NPC 的編號都讀不出來**。BOSS 判斷因此完全沒有輸入，浮窗在任何副本都不會切換到 BOSS 顯示。本版已對齊新的排列方式，並收緊辨識條件以降低誤讀。
-- **補上「穆斯菲爾的聖杯」漏收的 4 筆 BOSS** — 普通難度的守護劍（左／右），以及凱德利斯在困難與普通兩個難度下的第二實體。此前在普通難度打這幾隻不會進入 BOSS 模式。
-- BOSS 資料庫總數 950 → **963**，NPC 資料總數 6,626 → **6,639**。
+- **補上「穆斯菲爾的聖杯」漏收的 4 筆 BOSS** — 普通難度的炎火守護劍（左／右），以及凱德利斯在困難與普通兩個難度下的第二實體。此前在普通難度打這幾隻不會進入 BOSS 模式。
+- BOSS 資料庫總數 950 → **1,079**，NPC 資料總數 6,626 → **6,714**。
 
 ### v9.4.2 – v9.4.3 的內容（這兩版未在此發布，一併列出）
 - **新增副本「被蠶食的德烏斯研究基地」** — 遠征副本，三隻 BOSS 的探險／征服[普通]／征服[困難] 三個難度全部支援 BOSS 識別與戰報分組。
@@ -62,8 +71,7 @@
 - **補上兩隻先前未被識別的 BOSS** — 克勞洞穴的「克勞封印守護者」與烏努庫庫峽谷的「烏努庫庫風術士」。
 
 ### 已知限制
-- **本版修正未經遊戲內實測** — 修正已用 9/9 更新後的真實封包資料做離線回歸（修正前完全讀不到 NPC 編號，修正後可正確讀出並辨識副本 BOSS），打包後也確認程式可正常啟動，但開發側未實際進入遊戲對戰驗證。**若更新後 BOSS 模式仍未啟動，請回報所在副本、難度與 BOSS 名稱。**
-- **「悲嘆的雪原」的中文名稱與 BOSS 譯名待確認** — 這些名稱依本程式既有的譯名慣例推導，尚未與遊戲內的官方中文名稱核對，可能與遊戲內顯示不同。**不影響 BOSS 識別、DPS 計算或戰報上傳。** 若與遊戲內名稱不符請回報，下一版更正。
+- 修正已用遊戲改版後的真實戰鬥封包驗證。若有副本仍未進入 BOSS 模式，請回報所在副本、難度與 BOSS 名稱
 - **「悲嘆的雪原」三個難度目前不分開標示** — 三個難度的 BOSS 都會被正確辨識，但戰報分類中不會顯示難度標籤（哪一組對應哪個難度尚未確認）。
 - **更新完成後需手動關閉主程式（本版未修復）** — 更新程式下載完成並關閉後，DPS 主程式不會自動退出，請手動關閉；關閉後新版本會自動啟動並完成更新，**更新結果正確**。此限制自 v9.3 起存在。
 - **切換 Windows 顯示縮放比後可能卡死或顯示異常，請重新啟動本程式** — 已加入變更偵測與重啟提示，但 Windows 事件派發時機不保證提示能趕在卡死前彈出。切換縮放比前請先關閉本程式。
@@ -78,18 +86,23 @@
 
 <summary>简体中文</summary>
 
-## v9.4.4 (2026-09-10)
+## v9.4.4 (2026-12-23)
 
 > 本版**不需重新同意**上传条款（条款维持 v9.4 的 2.3，无变更）。
 > 本版**含代码变更**，请务必完成更新，仅替换数据档无效。
 
 ### 新功能
-- **添加圣域「悲叹的雪原」** — 2026-09-09 游戏更新添加的圣域副本。本版收录「归还者特里顿」与「德尔特拉斯」共 9 笔 BOSS 实体，涵盖三个难度，BOSS 识别与战报分组皆已支持。
+- **添加圣域「悲叹的雪原」** — 2026-09-09 游戏更新添加的圣域副本。本版收录「回归者特里顿」与「泰尔拉斯」共 9 笔 BOSS 实体，涵盖三个难度，BOSS 识别与战报分组皆已支持。
+- **新增副本「狂信乌努库库峡谷」** — 普通、困难两个难度，三只 BOSS 全部支持
+- **新增副本「耶拉库斯遗迹」** — 超越副本，三只 BOSS 三个阶段全部支持
+- **「深渊重铸:卢德莱」补上其他难度，「穆斯菲尔的圣杯」「火之神殿」补上新一组 BOSS**
+- **恶梦新增追击者史托夫、冰冻的执行者艾伦、代笔人贝卢姆，并补上大神官幻影、奥拉姆斯、希尔拉德、处刑者努亚，各 10 个阶段**
+- **天界、魔界第二张地图补上 11 只野外王**
 
 ### 修正
 - **修正 9/9 游戏更新后所有副本都无法进入 BOSS 模式** — 游戏在 2026-09-09 的更新中调整了 NPC 信息在封包中的排列方式，本程序沿用旧有的读取位置，导致**场上任何 NPC 的编号都读不出来**。BOSS 判断因此完全没有输入，浮窗在任何副本都不会切换到 BOSS 显示。本版已对齐新的排列方式，并收紧辨识条件以降低误读。
-- **补上「穆斯菲尔的圣杯」漏收的 4 笔 BOSS** — 普通难度的守护剑（左／右），以及凯德利斯在困难与普通两个难度下的第二实体。此前在普通难度打这几只不会进入 BOSS 模式。
-- BOSS 数据库总数 950 → **963**，NPC 数据总数 6,626 → **6,639**。
+- **补上「穆斯菲尔的圣杯」漏收的 4 笔 BOSS** — 普通难度的炎火守护剑（左／右），以及凯德利斯在困难与普通两个难度下的第二实体。此前在普通难度打这几只不会进入 BOSS 模式。
+- BOSS 数据库总数 950 → **1,079**，NPC 数据总数 6,626 → **6,714**。
 
 ### v9.4.2 – v9.4.3 的内容（这两版未在此发布，一并列出）
 - **添加副本「被蚕食的德乌斯研究基地」** — 远征副本，三只 BOSS 的探险／征服[普通]／征服[困难] 三个难度全部支持 BOSS 识别与战报分组。
@@ -99,8 +112,7 @@
 - **补上两只先前未被识别的 BOSS** — 克劳洞穴的「克劳封印守护者」与乌努库库峡谷的「乌努库库风术士」。
 
 ### 已知限制
-- **本版修正未经游戏内实测** — 修正已用 9/9 更新后的真实封包数据做脱机回归（修正前完全读不到 NPC 编号，修正后可正确读出并辨识副本 BOSS），打包后也确认程序可正常启动，但开发侧未实际进入游戏对战验证。**若更新后 BOSS 模式仍未启动，请回报所在副本、难度与 BOSS 名称。**
-- **「悲叹的雪原」的中文名称与 BOSS 译名待确认** — 这些名称依本程序既有的译名惯例推导，尚未与游戏内的官方中文名称核对，可能与游戏内显示不同。**不影响 BOSS 识别、DPS 计算或战报上传。** 若与游戏内名称不符请回报，下一版更正。
+- 修正已用游戏改版后的真实战斗封包验证。若有副本仍未进入 BOSS 模式，请回报所在副本、难度与 BOSS 名称
 - **「悲叹的雪原」三个难度目前不分开标示** — 三个难度的 BOSS 都会被正确辨识，但战报分类中不会显示难度标签（哪一组对应哪个难度尚未确认）。
 - **更新完成后需手动关闭主程序（本版未修复）** — 更新程序下载完成并关闭后，DPS 主程序不会自动退出，请手动关闭；关闭后新版本会自动启动并完成更新，**更新结果正确**。此限制自 v9.3 起存在。
 - **切换 Windows 显示缩放比后可能卡死或显示异常，请重新启动本程序** — 已加入变更侦测与重启提示，但 Windows 事件派发时机不保证提示能赶在卡死前弹出。切换缩放比前请先关闭本程序。
