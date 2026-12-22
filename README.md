@@ -114,7 +114,7 @@ A 2D timeline view of the entire party's skill casts — "What was everyone doin
 - **Report Panel** — sidebar drawer with search/filter/upload
 - **Report Upload** — one-click upload to Eternal Hive or Aletheia Community; other players auto-anonymized (v9.0)
 - **Full Report Upload** — reports to the Aletheia community now carry every skill's full metrics and healing, powering class skill leaderboards and spec/stigma stats (v9.1)
-- **Automatic Report Upload (Free users)** — compliant reports upload anonymously and automatically to the Aletheia Community (startup consent required); Sponsors have it off by default with manual target selection kept; teammates are always anonymous (v9.3)
+- **Automatic Report Upload** — compliant reports upload anonymously to the Aletheia Community after you agree at startup. You can turn this off from the menu or choose a destination manually. Teammates are always anonymous
 - **Server in Reports** — uploads carry your server (for yourself and every participant), so community leaderboards can categorize by server (v9.4)
 - **Report Analyzer** — compare performance against historical class averages, with DPS/HPS/speedrun modes
 - Summon damage automatically merged under the summoner
@@ -166,32 +166,9 @@ Upload combat reports to Eternal Hive for detailed analysis and skill timelines:
 
 ---
 
-## Free vs Sponsor
+## Everything Is Free
 
-| Feature | Free | Sponsor |
-|---------|------|---------|
-| Real-Time Overlay (Global / Timer / Boss) | ✔ | ✔ |
-| Hover Skill Panel · Cast ECG · Buff Timeline · Damage Type Capsules | ✔ | ✔ |
-| Personal Report Window (latest 20 fights) | ✔ | ✔ |
-| Report Management (browse / filter / delete) | ✔ | ✔ |
-| Video Search | ✔ | ✔ |
-| Hotkeys (overlay / main window, customizable) | ✔ | ✔ |
-| Network Adapter Selection & Accelerator Detection | ✔ | ✔ |
-| Environment Diagnostics | ✔ | ✔ |
-| Eternal Hive Lookup (PvE score / avatar) | ✔ | ✔ |
-| Auto-Updater | ✔ | ✔ |
-| Automatic Report Upload | ✔ (always on) | ✔ (toggleable) |
-| Community Mixed Leaderboard | ✔ | ✔ |
-| Main Window (rankings + combat detail + report sidebar) | — | ✔ |
-| Aletheia Analyzer (DPS / HPS / Speedrun) | — | ✔ |
-| Aletheia SkillMAP (full party skill timeline) | — | ✔ |
-| Manual Report Upload (choose Eternal Hive / Community) | — | ✔ |
-| Show Your Nickname on Uploads | — | ✔ |
-| Community Class & Skill Leaderboards | — | ✔ |
-
-A sponsor key is a thank-you for supporting development, not a subscription service. Keys start at **30 days** and scale with the amount contributed. Free features do not require a key.
-
----
+From v9.5 every feature is free and needs no serial. Sponsoring is voluntary support. Serials that are still valid keep working until they expire.
 
 ## Installation & Usage
 
@@ -203,7 +180,7 @@ A sponsor key is a thank-you for supporting development, not a subscription serv
 1. Install Npcap
 2. Download the latest version → [Releases](../../releases)
 3. Extract, then launch **ALETHEIA-DPS.exe** (right-click → Run as Administrator) — from v9.1 this is the entry point, with built-in auto-update
-4. On first launch, sign in with Discord and agree to the report-upload terms (both required to enter the main window). Optionally activate an `AION2-XXXX-XXXX` serial for Pro — without it the main window is blurred, but the overlay and basic monitoring still work.
+4. On first launch, sign in with Discord and agree to the report-upload terms (both required to enter the main window).
 5. Launch the game and data will appear automatically
 
 ### Global Hotkeys

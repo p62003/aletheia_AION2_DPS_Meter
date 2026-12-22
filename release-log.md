@@ -4,40 +4,21 @@
 
 <summary>English</summary>
 
-## v9.4.4 (2026-12-23)
+## v9.5 (2026-12-23)
 
-> This version does **not** require re-consenting to the upload terms (they remain at v2.3, unchanged from v9.4).
-> This version **contains code changes** — please complete the update; swapping data files alone will not work.
+### Everything Is Free
+- Every desktop feature is now free and needs no serial: the main window, Analyzer, SkillMAP and manual upload
+- Everyone can now turn auto-upload and showing their own nickname on or off
+- Per-class and skill boards on the community site are open to all
+- Sponsoring is now voluntary support and serials are no longer sold. Serials that are still valid keep working until they expire
 
-### New Features
-- **New Sanctuary: Snowfield of Lament** — The sanctuary dungeon added in the 2026-09-09 game update. This version registers 9 boss entities across its three difficulties — Triton the Returned and Deltras — with full boss detection and report grouping.
-- **New dungeon: Fanatical Urugugu Canyon** — all three bosses supported on Normal and Hard
-- **New dungeon: Eracus Ruins** — a transcendence dungeon with all three bosses supported across three stages
-- **More difficulties of Reforged Abyss: Ludra, plus additional boss sets in Chalice of Musphe and Fire Temple**
-- **Nightmare: added Chaser Stof, Frozen Executor Erne and Scribe Vellum, plus High Priestess's Illusion, Aulamus, Heladrir and Executioner Nua, 10 stages each**
-- **11 field bosses added for the second Elysea and Asmodae maps**
+### Improvements
+- Added support for accelerators such as Xunyou that route the game through an IP address on your own PC
 
-### Fixes
-- **Fixed boss mode failing to activate in every dungeon after the 9/9 game update** — The 2026-09-09 update rearranged how NPC information is laid out inside game packets. The app kept reading from the old position, so **no NPC's identifier could be read at all**. Boss detection was left with no input, and the overlay never switched to the boss display in any dungeon. This version realigns to the new layout and tightens the detection conditions to reduce misreads.
-- **Added 4 missing bosses in Chalice of Musphe** — The Blazing Guardian Swords (Left / Right) on Normal difficulty, plus Kaldrix's second entity on both Hard and Normal. Fighting these on Normal previously did not trigger boss mode.
-- The boss database grew from 950 to **1,079**, and the NPC database from 6,626 to **6,714**.
-
-### Included from v9.4.2 – v9.4.3 (neither was published here)
-- **New dungeon: Consumed Deus Research Base** — An expedition dungeon with full boss detection and report grouping for its three bosses across Exploration, Conquest [Normal] and Conquest [Hard].
-- **New dungeon: Noiran's Hidden Legacy** — A transcendence dungeon with all three bosses supported across all four grades.
-- **46 boss clones and summoned entities added for the two new dungeons** — Some bosses split into clones mid-fight or summon entities that carry their own NPC identifiers. Only the main bosses had been registered, so damage landing on those entities was not recognised as a boss.
-- **"Large" added to the overlay size options** — The right-click "Overlay Size" menu now offers Large alongside Normal and Mini. Both the window and the text scale up; Normal and Mini look exactly as before.
-- **Two previously unrecognised bosses added** — Krao Seal Guardian in Krao Cave and Urugugu Wind Mage in Urugugu Canyon.
-
-### Known Limitations
-- The fix was validated against real combat data captured after the game update. If boss mode does not activate somewhere, please report the dungeon, difficulty and boss name
-- **The three difficulties of Snowfield of Lament are not labelled separately** — Bosses on all three difficulties are detected correctly, but report categories will not show a difficulty tag (which ID block maps to which difficulty is not yet confirmed).
-- **Close the app manually after an update (not fixed in this version)** — Once the updater finishes downloading and closes, the DPS main program does not exit on its own. Close it manually and the new version launches automatically, **completing the update correctly**. This limitation has existed since v9.3.
-- **Changing Windows display scaling may freeze or corrupt the app — please restart it** — Change detection and a restart prompt are in place, but Windows event-dispatch timing does not guarantee the prompt appears before the freeze. Close the app before changing display scaling.
-- **A few reports may show a wrong gear score** — A known gear-score read anomaly (correct sometimes and wrong other times on the same character, with a constant wrong value) is under investigation. Combat data and DPS are unaffected.
-- **Trial difficulty awaits field reports** — Trial data is in place (v9.3), but boss identification and report tagging still await user reports, as we cannot enter Trial content on our side.
-- **Overlay not visible in Exclusive Fullscreen** — Exclusive Fullscreen bypasses the Windows DWM compositor, hiding all topmost overlays. Use Borderless / Windowed Fullscreen instead.
-- **Combat details may be cut off on small screens at high scaling** — For example 1366×768 at 125%. Lower the display scaling or use a higher resolution.
+### Reminders
+- The upload terms are now version 2.4, so you will be asked to agree once after updating
+- The main window and Report Manager show one dismissible card about another game by the author
+- If Xunyou still captures nothing, please report it with a diagnostic report
 
 </details>
 
@@ -45,40 +26,21 @@
 
 <summary>繁體中文</summary>
 
-## v9.4.4 (2026-12-23)
+## v9.5 (2026-12-23)
 
-> 本版**不需重新同意**上傳條款（條款維持 v9.4 的 2.3，無變更）。
-> 本版**含程式碼變更**，請務必完成更新，僅替換資料檔無效。
+### 全功能免費
+- 客戶端所有功能免費，不需要序號：主視窗、Analyzer、SkillMAP、手動上傳都能直接用
+- 自動上傳與「上傳顯示本人暱稱」改成所有人都能自己開關
+- 社群平台的各職業榜與技能榜開放瀏覽
+- 贊助改為自願支持，不再販售序號；仍在效期內的序號可以用到到期
 
-### 新功能
-- **新增聖域「悲嘆的雪原」** — 2026-09-09 遊戲更新新增的聖域副本。本版收錄「回歸者特里頓」與「泰爾拉斯」共 9 筆 BOSS 實體，涵蓋三個難度，BOSS 識別與戰報分組皆已支援。
-- **新增副本「狂信烏努庫庫峽谷」** — 普通、困難兩個難度，三隻 BOSS 全部支援
-- **新增副本「耶拉庫斯遺跡」** — 超越副本，三隻 BOSS 三個階段全部支援
-- **「深淵重鑄:盧德萊」補上其他難度，「穆斯菲爾的聖杯」「火之神殿」補上新一組 BOSS**
-- **惡夢新增追擊者史托夫、冰凍的執行者艾倫、代筆人貝盧姆，並補上大神官幻影、奧拉姆斯、希爾拉德、處刑者努亞，各 10 個階段**
-- **天界、魔界第二張地圖補上 11 隻野外王**
+### 改善
+- 支援迅游這類把遊戲連線導到本機 IP 的加速器
 
-### 修正
-- **修正 9/9 遊戲更新後所有副本都無法進入 BOSS 模式** — 遊戲在 2026-09-09 的更新中調整了 NPC 資訊在封包中的排列方式，本程式沿用舊有的讀取位置，導致**場上任何 NPC 的編號都讀不出來**。BOSS 判斷因此完全沒有輸入，浮窗在任何副本都不會切換到 BOSS 顯示。本版已對齊新的排列方式，並收緊辨識條件以降低誤讀。
-- **補上「穆斯菲爾的聖杯」漏收的 4 筆 BOSS** — 普通難度的炎火守護劍（左／右），以及凱德利斯在困難與普通兩個難度下的第二實體。此前在普通難度打這幾隻不會進入 BOSS 模式。
-- BOSS 資料庫總數 950 → **1,079**，NPC 資料總數 6,626 → **6,714**。
-
-### v9.4.2 – v9.4.3 的內容（這兩版未在此發布，一併列出）
-- **新增副本「被蠶食的德烏斯研究基地」** — 遠征副本，三隻 BOSS 的探險／征服[普通]／征服[困難] 三個難度全部支援 BOSS 識別與戰報分組。
-- **新增副本「諾伊蘭隱藏的遺產」** — 超越副本，三隻 BOSS 四個難度全部支援。
-- **補上兩個新副本的 BOSS 分身與召喚實體共 46 筆** — 部分 BOSS 會在戰鬥中分裂出分身，或召喚出帶有獨立 NPC 編號的實體；先前只收錄了 BOSS 本體，打到這些實體時不會被辨識為 BOSS。
-- **浮窗新增「放大尺寸」檔位** — 右鍵選單「浮窗尺寸」除原有的「標準」「迷你」外新增「放大」，視窗與文字一起放大；原有兩檔外觀完全不變。
-- **補上兩隻先前未被識別的 BOSS** — 克勞洞穴的「克勞封印守護者」與烏努庫庫峽谷的「烏努庫庫風術士」。
-
-### 已知限制
-- 修正已用遊戲改版後的真實戰鬥封包驗證。若有副本仍未進入 BOSS 模式，請回報所在副本、難度與 BOSS 名稱
-- **「悲嘆的雪原」三個難度目前不分開標示** — 三個難度的 BOSS 都會被正確辨識，但戰報分類中不會顯示難度標籤（哪一組對應哪個難度尚未確認）。
-- **更新完成後需手動關閉主程式（本版未修復）** — 更新程式下載完成並關閉後，DPS 主程式不會自動退出，請手動關閉；關閉後新版本會自動啟動並完成更新，**更新結果正確**。此限制自 v9.3 起存在。
-- **切換 Windows 顯示縮放比後可能卡死或顯示異常，請重新啟動本程式** — 已加入變更偵測與重啟提示，但 Windows 事件派發時機不保證提示能趕在卡死前彈出。切換縮放比前請先關閉本程式。
-- **少數戰報的裝備評分可能顯示錯誤** — 已知有裝分讀取異常的個案（同一角色時對時錯、錯值固定），調查中；戰鬥數據與 DPS 不受影響。
-- **試煉難度待用戶回報** — 試煉資料已就位（v9.3），但 BOSS 識別與戰報標記仍待用戶回報，開發側無法進入試煉內容。
-- **獨佔全螢幕下浮窗無法顯示** — 獨佔全螢幕會繞過 Windows DWM 合成器，所有最上層浮窗都會被隱藏，請改用無邊框／視窗化全螢幕。
-- **小螢幕高縮放比下戰鬥細節可能被裁切** — 例如 1366×768 搭配 125% 縮放。可降低顯示縮放比或改用較高解析度。
+### 提醒
+- 上傳條款更新至 2.4，更新後需要重新勾選同意一次
+- 主視窗與戰報管理會顯示一張可關閉的推薦卡片，介紹作者的另一款遊戲
+- 使用迅游若仍抓不到封包，請回報並附上診斷報告
 
 </details>
 
@@ -86,39 +48,20 @@
 
 <summary>简体中文</summary>
 
-## v9.4.4 (2026-12-23)
+## v9.5 (2026-12-23)
 
-> 本版**不需重新同意**上传条款（条款维持 v9.4 的 2.3，无变更）。
-> 本版**含代码变更**，请务必完成更新，仅替换数据档无效。
+### 全功能免费
+- 客户端所有功能免费，不需要序号：主窗口、Analyzer、SkillMAP、手动上传都能直接用
+- 自动上传与「上传显示本人暱称」改成所有人都能自己开关
+- 社群平台的各职业榜与技能榜开放浏览
+- 赞助改为自愿支持，不再贩售序号；仍在效期内的序号可以用到到期
 
-### 新功能
-- **添加圣域「悲叹的雪原」** — 2026-09-09 游戏更新添加的圣域副本。本版收录「回归者特里顿」与「泰尔拉斯」共 9 笔 BOSS 实体，涵盖三个难度，BOSS 识别与战报分组皆已支持。
-- **新增副本「狂信乌努库库峡谷」** — 普通、困难两个难度，三只 BOSS 全部支持
-- **新增副本「耶拉库斯遗迹」** — 超越副本，三只 BOSS 三个阶段全部支持
-- **「深渊重铸:卢德莱」补上其他难度，「穆斯菲尔的圣杯」「火之神殿」补上新一组 BOSS**
-- **恶梦新增追击者史托夫、冰冻的执行者艾伦、代笔人贝卢姆，并补上大神官幻影、奥拉姆斯、希尔拉德、处刑者努亚，各 10 个阶段**
-- **天界、魔界第二张地图补上 11 只野外王**
+### 改善
+- 支持迅游这类把游戏连接导到本机 IP 的加速器
 
-### 修正
-- **修正 9/9 游戏更新后所有副本都无法进入 BOSS 模式** — 游戏在 2026-09-09 的更新中调整了 NPC 信息在封包中的排列方式，本程序沿用旧有的读取位置，导致**场上任何 NPC 的编号都读不出来**。BOSS 判断因此完全没有输入，浮窗在任何副本都不会切换到 BOSS 显示。本版已对齐新的排列方式，并收紧辨识条件以降低误读。
-- **补上「穆斯菲尔的圣杯」漏收的 4 笔 BOSS** — 普通难度的炎火守护剑（左／右），以及凯德利斯在困难与普通两个难度下的第二实体。此前在普通难度打这几只不会进入 BOSS 模式。
-- BOSS 数据库总数 950 → **1,079**，NPC 数据总数 6,626 → **6,714**。
-
-### v9.4.2 – v9.4.3 的内容（这两版未在此发布，一并列出）
-- **添加副本「被蚕食的德乌斯研究基地」** — 远征副本，三只 BOSS 的探险／征服[普通]／征服[困难] 三个难度全部支持 BOSS 识别与战报分组。
-- **添加副本「诺伊兰隐藏的遗产」** — 超越副本，三只 BOSS 四个难度全部支持。
-- **补上两个新副本的 BOSS 分身与召唤实体共 46 笔** — 部分 BOSS 会在战斗中分裂出分身，或召唤出带有独立 NPC 编号的实体；先前只收录了 BOSS 本体，打到这些实体时不会被辨识为 BOSS。
-- **浮窗添加「放大尺寸」档位** — 右键菜单「浮窗尺寸」除原有的「标准」「迷你」外添加「放大」，窗口与文本一起放大；原有两档外观完全不变。
-- **补上两只先前未被识别的 BOSS** — 克劳洞穴的「克劳封印守护者」与乌努库库峡谷的「乌努库库风术士」。
-
-### 已知限制
-- 修正已用游戏改版后的真实战斗封包验证。若有副本仍未进入 BOSS 模式，请回报所在副本、难度与 BOSS 名称
-- **「悲叹的雪原」三个难度目前不分开标示** — 三个难度的 BOSS 都会被正确辨识，但战报分类中不会显示难度标签（哪一组对应哪个难度尚未确认）。
-- **更新完成后需手动关闭主程序（本版未修复）** — 更新程序下载完成并关闭后，DPS 主程序不会自动退出，请手动关闭；关闭后新版本会自动启动并完成更新，**更新结果正确**。此限制自 v9.3 起存在。
-- **切换 Windows 显示缩放比后可能卡死或显示异常，请重新启动本程序** — 已加入变更侦测与重启提示，但 Windows 事件派发时机不保证提示能赶在卡死前弹出。切换缩放比前请先关闭本程序。
-- **少数战报的装备评分可能显示错误** — 已知有装分读取异常的个案（同一角色时对时错、错值固定），调查中；战斗数据与 DPS 不受影响。
-- **试炼难度待用户回报** — 试炼数据已就位（v9.3），但 BOSS 识别与战报标记仍待用户回报，开发侧无法进入试炼内容。
-- **独占全屏幕下浮窗无法显示** — 独占全屏幕会绕过 Windows DWM 合成器，所有最上层浮窗都会被隐藏，请改用无边框／窗口化全屏幕。
-- **小屏幕高缩放比下战斗细节可能被裁切** — 例如 1366×768 搭配 125% 缩放。可降低显示缩放比或改用较高分辨率。
+### 提醒
+- 上传条款更新至 2.4，更新后需要重新勾选同意一次
+- 主窗口与战报管理会显示一张可关闭的推荐卡片，介绍作者的另一款游戏
+- 使用迅游若仍抓不到封包，请回报并附上诊断报告
 
 </details>
